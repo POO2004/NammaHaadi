@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <fragment
+        android:id="@+id/map"
+        android:name="com.google.android.gms.maps.SupportMapFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <androidx.appcompat.widget.SearchView
+            android:id="@+id/mapSearch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:queryHint="Search location"
+            android:background="@android:color/white"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="10dp">
+
+            <Button
+                android:id="@+id/btnSafe"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SAFE"
+                android:backgroundTint="#4CAF50"
+                android:textColor="@android:color/white"/>
+
+            <Button
+                android:id="@+id/btnFlooded"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="FLOODED"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="#F44336"
+                android:textColor="@android:color/white"/>
+
+            <Button
+                android:id="@+id/btnMuddy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MUDDY"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="#FFC107"
+                android:textColor="@android:color/black"/>
+
+            <Button
+                android:id="@+id/btnUndo"
+                android:layout_width="120dp"
+                android:layout_height="60dp"
+                android:text="UNDO"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:backgroundTint="#9C27B0"
+                android:layout_marginStart="8dp"
+                android:gravity="center"/>
+
+            <Button
+                android:id="@+id/btnClear"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CLEAR"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="#2196F3"
+                android:textColor="@android:color/white"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</FrameLayout>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "373374314446",
+    "project_id": "nammahaadi-poornima",
+    "storage_bucket": "nammahaadi-poornima.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:373374314446:android:9c6347cb93aebb84282d9f",
+        "android_client_info": {
+          "package_name": "com.example.nammahaadi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfGOjBfJJ2J_Rp2M-ccxN92YCVqdR_f7Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
